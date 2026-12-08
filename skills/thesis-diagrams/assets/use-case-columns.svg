@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="450pt" height="239pt" viewBox="0 0 450 239" font-family="'Times New Roman', SimSun, 宋体, serif" font-size="10.5" role="img" aria-labelledby="title desc">
+  <title id="title">设备管理员用例图</title>
+  <desc id="desc">角色居中，主要用例列在内侧，其包含的行为列在外侧。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 9 9">
+      <path d="M 1 1 L 8 4.5 L 1 8 Z" stroke="#202020" stroke-width="0.8" fill="#202020" />
+    </marker>
+    <marker id="open" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 9 9">
+      <path d="M 1 1 L 8 4.5 L 1 8" stroke="#202020" stroke-width="0.8" fill="none" />
+    </marker>
+    <marker id="triangle" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 9 9">
+      <path d="M 1 1 L 8 4.5 L 1 8 Z" stroke="#202020" stroke-width="0.8" fill="white" />
+    </marker>
+  </defs>
+  <rect width="450" height="239" fill="white" />
+  <g id="diagram">
+    <g id="associations">
+      <polyline points="213,119 177,69" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="213,119 177,173" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="237,119 273,69" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="237,119 273,173" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="105,69 87,69" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" stroke-dasharray="3 2" marker-end="url(#open)" />
+      <polyline points="345,69 362,69" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" stroke-dasharray="3 2" marker-end="url(#open)" />
+      <text x="95" y="47" text-anchor="middle" fill="#202020">«include»</text>
+      <text x="354" y="47" text-anchor="middle" fill="#202020">«include»</text>
+      <polyline points="105,173 87,173" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" stroke-dasharray="3 2" marker-end="url(#open)" />
+      <polyline points="345,173 362,173" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" stroke-dasharray="3 2" marker-end="url(#open)" />
+      <text x="95" y="151" text-anchor="middle" fill="#202020">«include»</text>
+      <text x="354" y="151" text-anchor="middle" fill="#202020">«include»</text>
+    </g>
+    <g id="actor">
+      <circle cx="225" cy="108" r="6" fill="white" stroke="#202020" stroke-width="0.85" />
+      <polyline points="225,114 225,128" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="213,119 237,119" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="215,137 225,128 235,137" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <text x="225" y="150" text-anchor="middle" fill="#202020">设备管理员</text>
+    </g>
+    <g id="use-1">
+      <ellipse cx="47" cy="69" rx="40" ry="17" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="47" y="72.5" text-anchor="middle" fill="#202020">核验库存</text>
+    </g>
+    <g id="use-2">
+      <ellipse cx="141" cy="69" rx="36" ry="17" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="141" y="72.5" text-anchor="middle" fill="#202020">审批申请</text>
+    </g>
+    <g id="use-3">
+      <ellipse cx="309" cy="69" rx="36" ry="17" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="309" y="72.5" text-anchor="middle" fill="#202020">登记设备</text>
+    </g>
+    <g id="use-4">
+      <ellipse cx="402" cy="69" rx="40" ry="17" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="402" y="72.5" text-anchor="middle" fill="#202020">校验编号</text>
+    </g>
+    <g id="use-5">
+      <ellipse cx="47" cy="173" rx="40" ry="17" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="47" y="176.5" text-anchor="middle" fill="#202020">登记状态</text>
+    </g>
+    <g id="use-6">
+      <ellipse cx="141" cy="173" rx="36" ry="17" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="141" y="176.5" text-anchor="middle" fill="#202020">处理归还</text>
+    </g>
+    <g id="use-7">
+      <ellipse cx="309" cy="173" rx="36" ry="17" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="309" y="176.5" text-anchor="middle" fill="#202020">导出记录</text>
+    </g>
+    <g id="use-8">
+      <ellipse cx="402" cy="173" rx="40" ry="17" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="402" y="176.5" text-anchor="middle" fill="#202020">生成文件</text>
+    </g>
+  </g>
+</svg>

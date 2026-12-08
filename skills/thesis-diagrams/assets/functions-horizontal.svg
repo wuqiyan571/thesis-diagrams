@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="450pt" height="418pt" viewBox="0 0 450 418" font-family="'Times New Roman', SimSun, 宋体, serif" font-size="10.5" role="img" aria-labelledby="title desc">
+  <title id="title">校园设备借用平台功能结构图</title>
+  <desc id="desc">从左向右分解六个核心模块，设备检索分支继续展开。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 9 9">
+      <path d="M 1 1 L 8 4.5 L 1 8 Z" stroke="#202020" stroke-width="0.8" fill="#202020" />
+    </marker>
+    <marker id="open" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 9 9">
+      <path d="M 1 1 L 8 4.5 L 1 8" stroke="#202020" stroke-width="0.8" fill="none" />
+    </marker>
+    <marker id="triangle" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 9 9">
+      <path d="M 1 1 L 8 4.5 L 1 8 Z" stroke="#202020" stroke-width="0.8" fill="white" />
+    </marker>
+  </defs>
+  <rect width="450" height="418" fill="white" />
+  <g id="diagram">
+    <g id="branches">
+      <polyline points="40,208 69,208" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="69,43 69,373" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="69,43 92,43" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="165,43 193,43" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="211,29 193,29 193,57 211,57" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="69,109 92,109" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="165,109 193,109" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="211,95 193,95 193,123 211,123" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="69,175 92,175" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="165,175 193,175" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="211,161 193,161 193,189 211,189" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="69,241 92,241" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="165,241 193,241" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="211,227 193,227 193,255 211,255" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="69,307 92,307" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="165,307 193,307" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="211,293 193,293 193,321 211,321" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="69,373 92,373" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="165,373 193,373" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="211,359 193,359 193,387 211,387" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="287,29 318,29" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="343,16 318,16 318,42 343,42" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+    </g>
+    <g id="system">
+      <rect x="12" y="153" width="28" height="110" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="26" y="179" text-anchor="middle" fill="#202020">设</text>
+      <text x="26" y="192" text-anchor="middle" fill="#202020">备</text>
+      <text x="26" y="205" text-anchor="middle" fill="#202020">借</text>
+      <text x="26" y="218" text-anchor="middle" fill="#202020">用</text>
+      <text x="26" y="231" text-anchor="middle" fill="#202020">平</text>
+      <text x="26" y="244" text-anchor="middle" fill="#202020">台</text>
+    </g>
+    <g id="module-1">
+      <rect x="92" y="30" width="73" height="26" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="128.5" y="46.5" text-anchor="middle" fill="#202020">设备目录</text>
+      <rect x="211" y="19" width="76" height="20" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="249" y="32.5" text-anchor="middle" fill="#202020">查找设备</text>
+      <rect x="211" y="47" width="76" height="20" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="249" y="60.5" text-anchor="middle" fill="#202020">查看详情</text>
+    </g>
+    <g id="module-2">
+      <rect x="92" y="96" width="73" height="26" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="128.5" y="112.5" text-anchor="middle" fill="#202020">借用申请</text>
+      <rect x="211" y="85" width="76" height="20" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="249" y="98.5" text-anchor="middle" fill="#202020">填写申请</text>
+      <rect x="211" y="113" width="76" height="20" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="249" y="126.5" text-anchor="middle" fill="#202020">撤回申请</text>
+    </g>
+    <g id="module-3">
+      <rect x="92" y="162" width="73" height="26" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="128.5" y="178.5" text-anchor="middle" fill="#202020">审批管理</text>
+      <rect x="211" y="151" width="76" height="20" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="249" y="164.5" text-anchor="middle" fill="#202020">核对条件</text>
+      <rect x="211" y="179" width="76" height="20" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="249" y="192.5" text-anchor="middle" fill="#202020">记录审批</text>
+    </g>
+    <g id="module-4">
+      <rect x="92" y="228" width="73" height="26" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="128.5" y="244.5" text-anchor="middle" fill="#202020">归还登记</text>
+      <rect x="211" y="217" width="76" height="20" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="249" y="230.5" text-anchor="middle" fill="#202020">登记交接</text>
+      <rect x="211" y="245" width="76" height="20" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="249" y="258.5" text-anchor="middle" fill="#202020">核验状态</text>
+    </g>
+    <g id="module-5">
+      <rect x="92" y="294" width="73" height="26" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="128.5" y="310.5" text-anchor="middle" fill="#202020">维修工单</text>
+      <rect x="211" y="283" width="76" height="20" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="249" y="296.5" text-anchor="middle" fill="#202020">提交报修</text>
+      <rect x="211" y="311" width="76" height="20" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="249" y="324.5" text-anchor="middle" fill="#202020">更新进度</text>
+    </g>
+    <g id="module-6">
+      <rect x="92" y="360" width="73" height="26" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="128.5" y="376.5" text-anchor="middle" fill="#202020">统计报表</text>
+      <rect x="211" y="349" width="76" height="20" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="249" y="362.5" text-anchor="middle" fill="#202020">汇总数据</text>
+      <rect x="211" y="377" width="76" height="20" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="249" y="390.5" text-anchor="middle" fill="#202020">导出报表</text>
+    </g>
+    <g id="search">
+      <rect x="343" y="6" width="93" height="20" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="389.5" y="19.5" text-anchor="middle" fill="#202020">按名称检索</text>
+      <rect x="343" y="32" width="93" height="20" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="389.5" y="45.5" text-anchor="middle" fill="#202020">按类别筛选</text>
+    </g>
+  </g>
+</svg>

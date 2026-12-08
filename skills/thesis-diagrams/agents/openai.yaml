@@ -1,0 +1,4 @@
+interface:
+  display_name: "毕业设计图示绘制"
+  short_description: "按软件工程毕业设计模板绘制、排版和核对六类图，可按截图编号选择版式"
+  default_prompt: "使用 $thesis-diagrams，根据我提供的项目材料选择版式，绘制符合毕业设计模板的图。"

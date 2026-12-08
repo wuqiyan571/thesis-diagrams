@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="450pt" height="248pt" viewBox="0 0 450 248" font-family="'Times New Roman', SimSun, 宋体, serif" font-size="10.5" role="img" aria-labelledby="title desc">
+  <title id="title">借用审批模块类图</title>
+  <desc id="desc">控制器关联服务，服务实现审批接口并依赖借用单。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 9 9">
+      <path d="M 1 1 L 8 4.5 L 1 8 Z" stroke="#202020" stroke-width="0.8" fill="#202020" />
+    </marker>
+    <marker id="open" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 9 9">
+      <path d="M 1 1 L 8 4.5 L 1 8" stroke="#202020" stroke-width="0.8" fill="none" />
+    </marker>
+    <marker id="triangle" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 9 9">
+      <path d="M 1 1 L 8 4.5 L 1 8 Z" stroke="#202020" stroke-width="0.8" fill="white" />
+    </marker>
+  </defs>
+  <rect width="450" height="248" fill="white" />
+  <g id="diagram">
+    <g id="relations">
+      <polyline points="108,77 108,151" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" marker-end="url(#open)" />
+      <polyline points="173,151 173,114 342,114 342,77" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" stroke-dasharray="5 3" marker-end="url(#triangle)" />
+      <polyline points="201,185 251,185" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" stroke-dasharray="4 3" marker-end="url(#open)" />
+      <text x="226" y="177" text-anchor="middle" fill="#202020">使用</text>
+    </g>
+    <g id="controller">
+      <rect x="14" y="15" width="187" height="62" fill="white" stroke="#202020" stroke-width="0.75" />
+      <polyline points="14,37 201,37" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="14,57 201,57" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <text x="107.5" y="29.5" text-anchor="middle" fill="#202020">LoanController</text>
+      <text x="19" y="50" text-anchor="start" fill="#202020">− service: LoanService</text>
+      <text x="19" y="70" text-anchor="start" fill="#202020">+ submit(id: int): bool</text>
+    </g>
+    <g id="interface">
+      <rect x="251" y="15" width="184" height="62" fill="white" stroke="#202020" stroke-width="0.75" />
+      <polyline points="251,37 435,37" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="251,57 435,57" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <text x="343" y="29.5" text-anchor="middle" fill="#202020">«interface» LoanPolicy</text>
+      <text x="256" y="70" text-anchor="start" fill="#202020">+ approve(id: int): bool</text>
+    </g>
+    <g id="service">
+      <rect x="14" y="151" width="187" height="76" fill="white" stroke="#202020" stroke-width="0.75" />
+      <polyline points="14,173 201,173" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="14,193 201,193" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <text x="107.5" y="165.5" text-anchor="middle" fill="#202020">LoanService</text>
+      <text x="19" y="186" text-anchor="start" fill="#202020">− limit: int</text>
+      <text x="19" y="206" text-anchor="start" fill="#202020">+ approve(id: int): bool</text>
+      <text x="19" y="220" text-anchor="start" fill="#202020">+ save(order: LoanOrder): void</text>
+    </g>
+    <g id="order">
+      <rect x="251" y="151" width="184" height="76" fill="white" stroke="#202020" stroke-width="0.75" />
+      <polyline points="251,173 435,173" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="251,207 435,207" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <text x="343" y="165.5" text-anchor="middle" fill="#202020">LoanOrder</text>
+      <text x="256" y="186" text-anchor="start" fill="#202020">− id: int</text>
+      <text x="256" y="200" text-anchor="start" fill="#202020">− status: String</text>
+      <text x="256" y="220" text-anchor="start" fill="#202020">+ close(): void</text>
+    </g>
+  </g>
+</svg>

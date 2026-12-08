@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="450pt" height="348pt" viewBox="0 0 450 348" font-family="'Times New Roman', SimSun, 宋体, serif" font-size="10.5" role="img" aria-labelledby="title desc">
+  <title id="title">校园设备借用平台架构图</title>
+  <desc id="desc">扁平色带，用户图标、业务块、数据圆柱与两侧支撑体系。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 9 9">
+      <path d="M 1 1 L 8 4.5 L 1 8 Z" stroke="#202020" stroke-width="0.8" fill="#202020" />
+    </marker>
+    <marker id="open" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 9 9">
+      <path d="M 1 1 L 8 4.5 L 1 8" stroke="#202020" stroke-width="0.8" fill="none" />
+    </marker>
+    <marker id="triangle" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 9 9">
+      <path d="M 1 1 L 8 4.5 L 1 8 Z" stroke="#202020" stroke-width="0.8" fill="white" />
+    </marker>
+  </defs>
+  <rect width="450" height="348" fill="white" />
+  <g id="diagram">
+    <g id="frame">
+      <text x="225" y="18.5" text-anchor="middle" fill="#202020">校园设备借用平台</text>
+      <rect x="10" y="30" width="26" height="307" fill="#CBDBF0" stroke="none" stroke-width="0.75" />
+      <text x="23" y="154.5" text-anchor="middle" fill="#202020">安</text>
+      <text x="23" y="167.5" text-anchor="middle" fill="#202020">全</text>
+      <text x="23" y="180.5" text-anchor="middle" fill="#202020">支</text>
+      <text x="23" y="193.5" text-anchor="middle" fill="#202020">撑</text>
+      <text x="23" y="206.5" text-anchor="middle" fill="#202020">体</text>
+      <text x="23" y="219.5" text-anchor="middle" fill="#202020">系</text>
+      <rect x="414" y="30" width="26" height="307" fill="#CBDBF0" stroke="none" stroke-width="0.75" />
+      <text x="427" y="148" text-anchor="middle" fill="#202020">管</text>
+      <text x="427" y="161" text-anchor="middle" fill="#202020">理</text>
+      <text x="427" y="174" text-anchor="middle" fill="#202020">与</text>
+      <text x="427" y="187" text-anchor="middle" fill="#202020">监</text>
+      <text x="427" y="200" text-anchor="middle" fill="#202020">控</text>
+      <text x="427" y="213" text-anchor="middle" fill="#202020">体</text>
+      <text x="427" y="226" text-anchor="middle" fill="#202020">系</text>
+    </g>
+    <g id="layer-1">
+      <rect x="41" y="30" width="368" height="65" fill="#FFDA96" stroke="none" stroke-width="0.75" />
+      <text x="57" y="55.2" text-anchor="middle" fill="#202020">用</text>
+      <text x="57" y="66" text-anchor="middle" fill="#202020">户</text>
+      <text x="57" y="76.8" text-anchor="middle" fill="#202020">层</text>
+    </g>
+    <g id="layer-2">
+      <rect x="41" y="99" width="368" height="50" fill="#FCE5BA" stroke="none" stroke-width="0.75" />
+      <text x="57" y="116.7" text-anchor="middle" fill="#202020">表</text>
+      <text x="57" y="127.5" text-anchor="middle" fill="#202020">现</text>
+      <text x="57" y="138.3" text-anchor="middle" fill="#202020">层</text>
+    </g>
+    <g id="layer-3">
+      <rect x="41" y="153" width="368" height="63" fill="#FCE5BA" stroke="none" stroke-width="0.75" />
+      <text x="57" y="177.2" text-anchor="middle" fill="#202020">业</text>
+      <text x="57" y="188" text-anchor="middle" fill="#202020">务</text>
+      <text x="57" y="198.8" text-anchor="middle" fill="#202020">层</text>
+    </g>
+    <g id="layer-4">
+      <rect x="41" y="220" width="368" height="53" fill="#FCE5BA" stroke="none" stroke-width="0.75" />
+      <text x="57" y="239.2" text-anchor="middle" fill="#202020">数</text>
+      <text x="57" y="250" text-anchor="middle" fill="#202020">据</text>
+      <text x="57" y="260.8" text-anchor="middle" fill="#202020">层</text>
+    </g>
+    <g id="layer-5">
+      <rect x="41" y="277" width="368" height="60" fill="#FCE5BA" stroke="none" stroke-width="0.75" />
+      <text x="57" y="288.9" text-anchor="middle" fill="#202020">基</text>
+      <text x="57" y="299.7" text-anchor="middle" fill="#202020">础</text>
+      <text x="57" y="310.5" text-anchor="middle" fill="#202020">资</text>
+      <text x="57" y="321.3" text-anchor="middle" fill="#202020">源</text>
+      <text x="57" y="332.1" text-anchor="middle" fill="#202020">层</text>
+    </g>
+    <g id="users">
+      <circle cx="165" cy="42" r="4" fill="white" stroke="#202020" stroke-width="0.85" />
+      <polyline points="165,46 165,55" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="157,51 173,51" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="159,64 165,55 171,64" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <text x="165" y="77" text-anchor="middle" fill="#202020">借用人</text>
+      <circle cx="302" cy="42" r="4" fill="white" stroke="#202020" stroke-width="0.85" />
+      <polyline points="302,46 302,55" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="294,51 310,51" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="296,64 302,55 308,64" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <text x="302" y="77" text-anchor="middle" fill="#202020">设备管理员</text>
+    </g>
+    <g id="presentation">
+      <rect x="79" y="112" width="99" height="25" fill="white" stroke="none" stroke-width="0.75" />
+      <text x="128.5" y="128" text-anchor="middle" fill="#202020">设备检索</text>
+      <rect x="187" y="112" width="99" height="25" fill="white" stroke="none" stroke-width="0.75" />
+      <text x="236.5" y="128" text-anchor="middle" fill="#202020">借用工作台</text>
+      <rect x="295" y="112" width="99" height="25" fill="white" stroke="none" stroke-width="0.75" />
+      <text x="344.5" y="128" text-anchor="middle" fill="#202020">运维看板</text>
+    </g>
+    <g id="services">
+      <rect x="79" y="159" width="99" height="21" fill="white" stroke="none" stroke-width="0.75" />
+      <text x="128.5" y="173" text-anchor="middle" fill="#202020">设备目录</text>
+      <rect x="187" y="159" width="99" height="21" fill="white" stroke="none" stroke-width="0.75" />
+      <text x="236.5" y="173" text-anchor="middle" fill="#202020">借用申请</text>
+      <rect x="295" y="159" width="99" height="21" fill="white" stroke="none" stroke-width="0.75" />
+      <text x="344.5" y="173" text-anchor="middle" fill="#202020">审批管理</text>
+      <rect x="79" y="185" width="99" height="21" fill="white" stroke="none" stroke-width="0.75" />
+      <text x="128.5" y="199" text-anchor="middle" fill="#202020">归还登记</text>
+      <rect x="187" y="185" width="99" height="21" fill="white" stroke="none" stroke-width="0.75" />
+      <text x="236.5" y="199" text-anchor="middle" fill="#202020">维修工单</text>
+      <rect x="295" y="185" width="99" height="21" fill="white" stroke="none" stroke-width="0.75" />
+      <text x="344.5" y="199" text-anchor="middle" fill="#202020">统计报表</text>
+    </g>
+    <g id="data">
+      <path d="M 102 234 C 102 227 198 227 198 234 L 198 258 C 198 265 102 265 102 258 Z" fill="white" stroke="#202020" stroke-width="0.75" />
+      <path d="M 102 234 C 102 240 198 240 198 234" fill="none" stroke="#202020" stroke-width="0.75" />
+      <text x="150" y="252.5" text-anchor="middle" fill="#202020">数据访问</text>
+      <path d="M 265 234 C 265 227 361 227 361 234 L 361 258 C 361 265 265 265 265 258 Z" fill="white" stroke="#202020" stroke-width="0.75" />
+      <path d="M 265 234 C 265 240 361 240 361 234" fill="none" stroke="#202020" stroke-width="0.75" />
+      <text x="313" y="252.5" text-anchor="middle" fill="#202020">对象持久化</text>
+    </g>
+    <g id="resources">
+      <rect x="97" y="295" width="123" height="25" fill="white" stroke="none" stroke-width="0.75" />
+      <text x="158.5" y="311" text-anchor="middle" fill="#202020">业务数据库</text>
+      <rect x="254" y="295" width="123" height="25" fill="white" stroke="none" stroke-width="0.75" />
+      <text x="315.5" y="311" text-anchor="middle" fill="#202020">附件存储</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="450pt" height="280pt" viewBox="0 0 450 280" font-family="'Times New Roman', SimSun, 宋体, serif" font-size="10.5" role="img" aria-labelledby="title desc">
+  <title id="title">借用人用例图</title>
+  <desc id="desc">四向布局，包含关系指向资格校验，扩展关系指向基础用例。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 9 9">
+      <path d="M 1 1 L 8 4.5 L 1 8 Z" stroke="#202020" stroke-width="0.8" fill="#202020" />
+    </marker>
+    <marker id="open" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 9 9">
+      <path d="M 1 1 L 8 4.5 L 1 8" stroke="#202020" stroke-width="0.8" fill="none" />
+    </marker>
+    <marker id="triangle" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 9 9">
+      <path d="M 1 1 L 8 4.5 L 1 8 Z" stroke="#202020" stroke-width="0.8" fill="white" />
+    </marker>
+  </defs>
+  <rect width="450" height="280" fill="white" />
+  <g id="diagram">
+    <g id="associations">
+      <polyline points="225,125 225,56" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="213,142 134,142" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="237,142 289,142" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="225,177 225,221" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="112,38 167,38" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" stroke-dasharray="4 3" marker-end="url(#open)" />
+      <text x="139" y="29" text-anchor="middle" fill="#202020">«extend»</text>
+      <polyline points="344,160 344,220" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" stroke-dasharray="4 3" marker-end="url(#open)" />
+      <text x="349" y="194" text-anchor="start" fill="#202020">«include»</text>
+    </g>
+    <g id="actor">
+      <circle cx="225" cy="131" r="6" fill="white" stroke="#202020" stroke-width="0.85" />
+      <polyline points="225,137 225,151" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="213,142 237,142" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="215,160 225,151 235,160" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <text x="225" y="173" text-anchor="middle" fill="#202020">借用人</text>
+    </g>
+    <g id="use-extend">
+      <ellipse cx="62" cy="38" rx="50" ry="18" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="62" y="41.5" text-anchor="middle" fill="#202020">申请续借</text>
+    </g>
+    <g id="use-base">
+      <ellipse cx="225" cy="38" rx="58" ry="18" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="225" y="41.5" text-anchor="middle" fill="#202020">查看借用记录</text>
+    </g>
+    <g id="use-catalog">
+      <ellipse cx="80" cy="142" rx="54" ry="18" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="80" y="145.5" text-anchor="middle" fill="#202020">查询设备</text>
+    </g>
+    <g id="use-apply">
+      <ellipse cx="344" cy="142" rx="55" ry="18" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="344" y="145.5" text-anchor="middle" fill="#202020">提交借用申请</text>
+    </g>
+    <g id="use-return">
+      <ellipse cx="225" cy="239" rx="54" ry="18" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="225" y="242.5" text-anchor="middle" fill="#202020">登记归还</text>
+    </g>
+    <g id="use-check">
+      <ellipse cx="344" cy="238" rx="58" ry="18" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="344" y="241.5" text-anchor="middle" fill="#202020">核验借用资格</text>
+    </g>
+  </g>
+</svg>

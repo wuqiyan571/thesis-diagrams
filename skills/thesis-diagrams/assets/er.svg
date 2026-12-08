@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="450pt" height="250pt" viewBox="0 0 450 250" font-family="'Times New Roman', SimSun, 宋体, serif" font-size="10.5" role="img" aria-labelledby="title desc">
+  <title id="title">设备借用实体联系图</title>
+  <desc id="desc">一个借用人可提交多张借用单，每张示例借用单只对应一台设备。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 9 9">
+      <path d="M 1 1 L 8 4.5 L 1 8 Z" stroke="#202020" stroke-width="0.8" fill="#202020" />
+    </marker>
+    <marker id="open" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 9 9">
+      <path d="M 1 1 L 8 4.5 L 1 8" stroke="#202020" stroke-width="0.8" fill="none" />
+    </marker>
+    <marker id="triangle" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 9 9">
+      <path d="M 1 1 L 8 4.5 L 1 8 Z" stroke="#202020" stroke-width="0.8" fill="white" />
+    </marker>
+  </defs>
+  <rect width="450" height="250" fill="white" />
+  <g id="diagram">
+    <g id="links">
+      <polyline points="67,68 67,107" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="67,137 67,179" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="225,68 225,107" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="225,137 225,179" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="383,68 383,107" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="383,137 383,179" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="98,122 122,122" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="170,122 194,122" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="256,122 280,122" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <polyline points="328,122 352,122" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <text x="109" y="116" text-anchor="middle" fill="#202020">1</text>
+      <text x="182" y="116" text-anchor="middle" fill="#202020">n</text>
+      <text x="268" y="116" text-anchor="middle" fill="#202020">n</text>
+      <text x="340" y="116" text-anchor="middle" fill="#202020">1</text>
+    </g>
+    <g id="entity-1">
+      <rect x="36" y="107" width="62" height="30" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="67" y="125.5" text-anchor="middle" fill="#202020">借用人</text>
+      <ellipse cx="67" cy="51" rx="52" ry="17" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="67" y="54.5" text-anchor="middle" fill="#202020" text-decoration="underline">借用人编号</text>
+      <ellipse cx="67" cy="197" rx="48" ry="18" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="67" y="200.5" text-anchor="middle" fill="#202020">姓名</text>
+    </g>
+    <g id="entity-2">
+      <rect x="194" y="107" width="62" height="30" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="225" y="125.5" text-anchor="middle" fill="#202020">借用单</text>
+      <ellipse cx="225" cy="51" rx="52" ry="17" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="225" y="54.5" text-anchor="middle" fill="#202020" text-decoration="underline">借用单号</text>
+      <ellipse cx="225" cy="197" rx="48" ry="18" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="225" y="200.5" text-anchor="middle" fill="#202020">申请日期</text>
+    </g>
+    <g id="entity-3">
+      <rect x="352" y="107" width="62" height="30" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="383" y="125.5" text-anchor="middle" fill="#202020">设备</text>
+      <ellipse cx="383" cy="51" rx="52" ry="17" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="383" y="54.5" text-anchor="middle" fill="#202020" text-decoration="underline">设备编号</text>
+      <ellipse cx="383" cy="197" rx="48" ry="18" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="383" y="200.5" text-anchor="middle" fill="#202020">设备名称</text>
+    </g>
+    <g id="submits">
+      <polygon points="146,105 170,122 146,139 122,122" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="146" y="125.5" text-anchor="middle" fill="#202020">提交</text>
+    </g>
+    <g id="for-device">
+      <polygon points="304,105 328,122 304,139 280,122" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="304" y="125.5" text-anchor="middle" fill="#202020">对应</text>
+    </g>
+  </g>
+</svg>

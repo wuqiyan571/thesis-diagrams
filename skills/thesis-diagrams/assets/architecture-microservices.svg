@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="450pt" height="454pt" viewBox="0 0 450 454" font-family="'Times New Roman', SimSun, 宋体, serif" font-size="10.5" role="img" aria-labelledby="title desc">
+  <title id="title">设备借用系统微服务架构图</title>
+  <desc id="desc">前端、网关、队列、业务服务、存储和运行环境分区。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 9 9">
+      <path d="M 1 1 L 8 4.5 L 1 8 Z" stroke="#202020" stroke-width="0.8" fill="#202020" />
+    </marker>
+    <marker id="open" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 9 9">
+      <path d="M 1 1 L 8 4.5 L 1 8" stroke="#202020" stroke-width="0.8" fill="none" />
+    </marker>
+    <marker id="triangle" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 9 9">
+      <path d="M 1 1 L 8 4.5 L 1 8 Z" stroke="#202020" stroke-width="0.8" fill="white" />
+    </marker>
+  </defs>
+  <rect width="450" height="454" fill="white" />
+  <g id="diagram">
+    <g id="layers">
+      <polyline points="10,12 390,12" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" stroke-dasharray="8 3 1 3" />
+      <polyline points="10,78 390,78" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" stroke-dasharray="8 3 1 3" />
+      <polyline points="10,132 390,132" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" stroke-dasharray="8 3 1 3" />
+      <polyline points="10,186 390,186" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" stroke-dasharray="8 3 1 3" />
+      <polyline points="10,309 390,309" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" stroke-dasharray="8 3 1 3" />
+      <polyline points="10,378 390,378" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" stroke-dasharray="8 3 1 3" />
+      <polyline points="10,440 390,440" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" stroke-dasharray="8 3 1 3" />
+      <text x="41" y="48.5" text-anchor="middle" fill="#202020">前端展示</text>
+      <text x="41" y="108.5" text-anchor="middle" fill="#202020">网关</text>
+      <text x="41" y="162.5" text-anchor="middle" fill="#202020">消息系统</text>
+      <text x="41" y="251" text-anchor="middle" fill="#202020">服务中心</text>
+      <text x="41" y="347" text-anchor="middle" fill="#202020">数据存储</text>
+      <text x="41" y="412.5" text-anchor="middle" fill="#202020">运行环境</text>
+    </g>
+    <g id="frontend">
+      <rect x="76" y="22" width="312" height="45" fill="#D9EEDB" stroke="#202020" stroke-width="0.75" />
+      <rect x="120" y="27" width="20" height="14" fill="white" stroke="#202020" stroke-width="0.75" />
+      <polyline points="130,41 130,44 124,44 136,44" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <text x="130" y="58.5" text-anchor="middle" fill="#202020">网页端</text>
+      <rect x="220" y="27" width="20" height="14" rx="2" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="230" y="58.5" text-anchor="middle" fill="#202020">移动端</text>
+      <rect x="320" y="27" width="20" height="14" fill="white" stroke="#202020" stroke-width="0.75" />
+      <polyline points="330,41 330,44 324,44 336,44" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <text x="330" y="58.5" text-anchor="middle" fill="#202020">管理端</text>
+    </g>
+    <g id="gateway">
+      <rect x="76" y="90" width="312" height="30" fill="#FFF3C9" stroke="#202020" stroke-width="0.75" />
+      <text x="232" y="108.5" text-anchor="middle" fill="#202020">API 网关　鉴权、路由、频率控制</text>
+    </g>
+    <g id="messages">
+      <rect x="76" y="143" width="312" height="31" fill="white" stroke="#202020" stroke-width="0.75" />
+      <rect x="81" y="148" width="73" height="21" fill="#F8DCE5" stroke="#202020" stroke-width="0.75" />
+      <text x="117.5" y="162" text-anchor="middle" fill="#202020">消息队列</text>
+      <rect x="168" y="148" width="91" height="21" fill="#F8DCE5" stroke="#202020" stroke-width="0.75" />
+      <text x="213.5" y="162" text-anchor="middle" fill="#202020">借用事件</text>
+      <rect x="274" y="148" width="103" height="21" fill="#F8DCE5" stroke="#202020" stroke-width="0.75" />
+      <text x="325.5" y="162" text-anchor="middle" fill="#202020">归还通知</text>
+    </g>
+    <g id="services">
+      <rect x="76" y="196" width="312" height="102" fill="white" stroke="#202020" stroke-width="0.75" />
+      <rect x="83" y="202" width="94" height="40" rx="3" fill="#DAE8F6" stroke="#202020" stroke-width="0.75" />
+      <polyline points="83,221 177,221" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <text x="130" y="215.5" text-anchor="middle" fill="#202020">REST API</text>
+      <text x="130" y="235.5" text-anchor="middle" fill="#202020">设备目录</text>
+      <rect x="184" y="202" width="94" height="40" rx="3" fill="#DAE8F6" stroke="#202020" stroke-width="0.75" />
+      <polyline points="184,221 278,221" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <text x="231" y="215.5" text-anchor="middle" fill="#202020">REST API</text>
+      <text x="231" y="235.5" text-anchor="middle" fill="#202020">借用申请</text>
+      <rect x="285" y="202" width="94" height="40" rx="3" fill="#DAE8F6" stroke="#202020" stroke-width="0.75" />
+      <polyline points="285,221 379,221" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <text x="332" y="215.5" text-anchor="middle" fill="#202020">REST API</text>
+      <text x="332" y="235.5" text-anchor="middle" fill="#202020">审批管理</text>
+      <rect x="83" y="248" width="94" height="40" rx="3" fill="#DAE8F6" stroke="#202020" stroke-width="0.75" />
+      <polyline points="83,267 177,267" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <text x="130" y="261.5" text-anchor="middle" fill="#202020">REST API</text>
+      <text x="130" y="281.5" text-anchor="middle" fill="#202020">归还登记</text>
+      <rect x="184" y="248" width="94" height="40" rx="3" fill="#DAE8F6" stroke="#202020" stroke-width="0.75" />
+      <polyline points="184,267 278,267" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <text x="231" y="261.5" text-anchor="middle" fill="#202020">REST API</text>
+      <text x="231" y="281.5" text-anchor="middle" fill="#202020">维修工单</text>
+      <rect x="285" y="248" width="94" height="40" rx="3" fill="#DAE8F6" stroke="#202020" stroke-width="0.75" />
+      <polyline points="285,267 379,267" fill="none" stroke="#202020" stroke-width="0.85" stroke-linejoin="round" />
+      <text x="332" y="261.5" text-anchor="middle" fill="#202020">REST API</text>
+      <text x="332" y="281.5" text-anchor="middle" fill="#202020">统计报表</text>
+    </g>
+    <g id="storage">
+      <rect x="76" y="321" width="233" height="45" fill="white" stroke="#202020" stroke-width="0.75" />
+      <rect x="82" y="332" width="68" height="22" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="116" y="346.5" text-anchor="middle" fill="#202020">业务主库</text>
+      <rect x="157" y="332" width="68" height="22" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="191" y="346.5" text-anchor="middle" fill="#202020">缓存</text>
+      <rect x="232" y="332" width="68" height="22" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="266" y="346.5" text-anchor="middle" fill="#202020">文件存储</text>
+    </g>
+    <g id="runtime">
+      <rect x="76" y="392" width="233" height="34" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="192.5" y="412.5" text-anchor="middle" fill="#202020">应用服务器与持久化卷</text>
+      <rect x="317" y="321" width="71" height="105" fill="white" stroke="#202020" stroke-width="0.75" />
+      <text x="352.5" y="370.5" text-anchor="middle" fill="#202020">容器环境</text>
+      <text x="352.5" y="383.5" text-anchor="middle" fill="#202020">Docker</text>
+      <rect x="397" y="22" width="42" height="100" fill="#F0BEBA" stroke="#202020" stroke-width="0.75" />
+      <text x="418" y="56" text-anchor="middle" fill="#202020">负</text>
+      <text x="418" y="69" text-anchor="middle" fill="#202020">载</text>
+      <text x="418" y="82" text-anchor="middle" fill="#202020">均</text>
+      <text x="418" y="95" text-anchor="middle" fill="#202020">衡</text>
+      <rect x="397" y="143" width="42" height="283" fill="#F8E4C8" stroke="#202020" stroke-width="0.75" />
+      <text x="418" y="262" text-anchor="middle" fill="#202020">日</text>
+      <text x="418" y="275" text-anchor="middle" fill="#202020">志</text>
+      <text x="418" y="288" text-anchor="middle" fill="#202020">与</text>
+      <text x="418" y="301" text-anchor="middle" fill="#202020">监</text>
+      <text x="418" y="314" text-anchor="middle" fill="#202020">控</text>
+    </g>
+  </g>
+</svg>
